@@ -1,0 +1,63 @@
+// Firebase Storage Security Rules for CarCare Pakistan
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    function isValidImageFile() {
+      return request.resource.contentType.matches('image/.*') &&
+             request.resource.size < 10 * 1024 * 1024; // 10MB limit
+    }
+    
+    function isValidDocumentFile() {
+      return (request.resource.contentType.matches('image/.*') ||
+              request.resource.contentType.matches('application/pdf') ||
+              request.resource.contentType.matches('application/msword') ||
+              request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.wordprocessingml.document')) &&
+             request.resource.size < 20 * 1024 * 1024; // 20MB limit
+    }
+
+    // Receipt photos - organized by user and vehicle
+    match /receipts/{userId}/{vehicleId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidImageFile();
+    }
+
+    // Vehicle photos - organized by user and vehicle
+    match /vehicle-photos/{userId}/{vehicleId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidImageFile();
+    }
+
+    // Profile photos - organized by user
+    match /profile-photos/{userId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidImageFile();
+    }
+
+    // Maintenance photos - organized by user and vehicle
+    match /maintenance-photos/{userId}/{vehicleId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidImageFile();
+    }
+
+    // Documents - organized by user and optionally by vehicle
+    match /documents/{userId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidDocumentFile();
+    }
+    
+    match /documents/{userId}/{vehicleId}/{fileName} {
+      allow read, write: if isAuthenticated() && isOwner(userId) && isValidDocumentFile();
+    }
+
+    // Deny all other access
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

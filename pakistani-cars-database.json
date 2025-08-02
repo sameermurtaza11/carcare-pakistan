@@ -1,0 +1,435 @@
+{
+  "makes": {
+    "Toyota": {
+      "name": "Toyota",
+      "country": "Japan",
+      "manufacturer": "Indus Motor Company (IMC)",
+      "models": {
+        "Yaris Sedan": {
+          "name": "Yaris Sedan",
+          "bodyType": "Sedan",
+          "category": "Economy",
+          "priceRange": "PKR 46.5 - 64.5 lacs",
+          "variants": [
+            {
+              "name": "Yaris 1.3L Manual",
+              "engine": "1298cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 46.5 lacs"
+            },
+            {
+              "name": "Yaris 1.3L CVT",
+              "engine": "1298cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 64.5 lacs"
+            }
+          ]
+        },
+        "Corolla": {
+          "name": "Corolla",
+          "bodyType": "Sedan",
+          "category": "Mid-Range",
+          "priceRange": "PKR 61.0 - 77.1 lacs",
+          "variants": [
+            {
+              "name": "Altis X Manual 1.6",
+              "engine": "1598cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 60.99 lacs",
+              "features": ["2 Airbags", "Navigation", "Steering Switches", "Rear Camera", "ABS", "9.0 Infotainment"]
+            },
+            {
+              "name": "Altis 1.6 X CVT-i",
+              "engine": "1598cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 66.99 lacs",
+              "features": ["2 Airbags", "Navigation", "Steering Switches", "Rear Camera", "ABS", "9.0 Infotainment"]
+            },
+            {
+              "name": "Altis X CVT-i 1.8",
+              "engine": "1798cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 70.29 lacs",
+              "features": ["2 Airbags", "Navigation", "Cruise Control", "DRLs"]
+            },
+            {
+              "name": "Altis 1.6 X CVT-i Special Edition",
+              "engine": "1598cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 73.39 lacs",
+              "features": ["2 Airbags", "Sun Roof", "Navigation", "Push Start", "Climate Control", "DRLs"]
+            },
+            {
+              "name": "Altis Grande X CVT-i 1.8 Beige Interior",
+              "engine": "1798cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 76.69 lacs",
+              "features": ["2 Airbags", "Sun Roof", "Navigation", "Push Start", "Driving Modes", "Climate Control"]
+            },
+            {
+              "name": "Altis Grande X CVT-i 1.8 Black Interior",
+              "engine": "1798cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 77.09 lacs",
+              "features": ["2 Airbags", "Sun Roof", "Navigation", "Push Start", "Driving Modes", "Climate Control"]
+            }
+          ]
+        },
+        "Corolla Cross": {
+          "name": "Corolla Cross",
+          "bodyType": "SUV",
+          "category": "Mid-Range",
+          "priceRange": "PKR 78.5 - 94.5 lacs",
+          "variants": [
+            {
+              "name": "Corolla Cross Base",
+              "engine": "1798cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 78.5 lacs"
+            }
+          ]
+        },
+        "Hilux": {
+          "name": "Hilux",
+          "bodyType": "Pickup",
+          "category": "Commercial",
+          "priceRange": "PKR 1.14 - 1.58 crore",
+          "variants": [
+            {
+              "name": "Hilux Single Cab",
+              "engine": "2400cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 1.14 crore"
+            }
+          ]
+        },
+        "Fortuner": {
+          "name": "Fortuner",
+          "bodyType": "SUV",
+          "category": "Premium",
+          "priceRange": "PKR 1.49 - 2.05 crore",
+          "variants": [
+            {
+              "name": "Fortuner Base",
+              "engine": "2700cc",
+              "transmission": "Automatic",
+              "fuelType": "Petrol",
+              "price": "PKR 1.49 crore"
+            }
+          ]
+        }
+      }
+    },
+    "Honda": {
+      "name": "Honda",
+      "country": "Japan",
+      "manufacturer": "Honda Atlas Cars Pakistan",
+      "models": {
+        "City": {
+          "name": "City",
+          "bodyType": "Sedan",
+          "category": "Economy",
+          "priceRange": "PKR 47.0 - 59.7 lacs",
+          "variants": [
+            {
+              "name": "City 1.2LS CVT",
+              "engine": "1199cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 47.37 lacs",
+              "features": ["i-VTEC Engine", "CVT Transmission"]
+            },
+            {
+              "name": "Aspire 1.5LAS CVT",
+              "engine": "1497cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 59.69 lacs",
+              "features": ["i-VTEC Engine", "CVT Transmission", "Premium Features"]
+            }
+          ]
+        },
+        "HR-V": {
+          "name": "HR-V",
+          "bodyType": "SUV",
+          "category": "Premium",
+          "priceRange": "PKR 75.5 - 90.0 lacs",
+          "variants": [
+            {
+              "name": "HR-V VTI",
+              "engine": "1500cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 75.49 lacs",
+              "features": ["i-VTEC Engine", "CVT Transmission"]
+            },
+            {
+              "name": "HR-V VTI-S",
+              "engine": "1500cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 77.99 lacs",
+              "features": ["i-VTEC Engine", "CVT Transmission", "Premium Features"]
+            },
+            {
+              "name": "HR-V e:HEV",
+              "engine": "1500cc Hybrid",
+              "transmission": "e-CVT",
+              "fuelType": "Hybrid",
+              "price": "PKR 89.99 lacs",
+              "features": ["Hybrid e:HEV System", "Electric Motor", "Advanced Technology"]
+            }
+          ]
+        },
+        "BR-V": {
+          "name": "BR-V",
+          "bodyType": "SUV",
+          "category": "Mid-Range",
+          "priceRange": "PKR 64.3 lacs",
+          "variants": [
+            {
+              "name": "BR-V CVT S",
+              "engine": "1500cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 64.29 lacs",
+              "features": ["i-VTEC Engine", "CVT Transmission", "7-Seater"]
+            }
+          ]
+        },
+        "Civic": {
+          "name": "Civic",
+          "bodyType": "Sedan",
+          "category": "Premium",
+          "priceRange": "PKR 88.3 lacs - 1.01 crore",
+          "variants": [
+            {
+              "name": "Civic Oriel",
+              "engine": "1500cc Turbo",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 88.3 lacs"
+            },
+            {
+              "name": "Civic RS",
+              "engine": "1500cc Turbo",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 1.01 crore"
+            }
+          ]
+        }
+      }
+    },
+    "Suzuki": {
+      "name": "Suzuki",
+      "country": "Japan",
+      "manufacturer": "Pak Suzuki Motors",
+      "models": {
+        "Alto": {
+          "name": "Alto",
+          "bodyType": "Hatchback",
+          "category": "Budget",
+          "priceRange": "PKR 29.9 - 33.3 lacs",
+          "variants": [
+            {
+              "name": "Alto VXR",
+              "engine": "658cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 29.95 lacs",
+              "features": ["R-Series Engine", "5-Speed Manual"]
+            },
+            {
+              "name": "Alto VXR-AGS",
+              "engine": "658cc",
+              "transmission": "AGS",
+              "fuelType": "Petrol",
+              "price": "PKR 31.66 lacs",
+              "features": ["R-Series Engine", "Auto Gear Shift"]
+            },
+            {
+              "name": "Alto VXL-AGS",
+              "engine": "658cc",
+              "transmission": "AGS",
+              "fuelType": "Petrol",
+              "price": "PKR 33.26 lacs",
+              "features": ["R-Series Engine", "Auto Gear Shift", "Premium Features"]
+            }
+          ]
+        },
+        "Cultus": {
+          "name": "Cultus",
+          "bodyType": "Hatchback",
+          "category": "Economy",
+          "priceRange": "PKR 40.9 - 45.9 lacs",
+          "variants": [
+            {
+              "name": "Cultus VXR Upgraded Version",
+              "engine": "1000cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 40.89 lacs",
+              "features": ["3-Cylinder Engine", "5-Speed Manual"]
+            },
+            {
+              "name": "Cultus VXL Upgraded Version",
+              "engine": "1000cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 43.59 lacs",
+              "features": ["3-Cylinder Engine", "5-Speed Manual", "Premium Features"]
+            },
+            {
+              "name": "Cultus VXL-AGS Upgraded Version",
+              "engine": "1000cc",
+              "transmission": "AGS",
+              "fuelType": "Petrol",
+              "price": "PKR 45.91 lacs",
+              "features": ["3-Cylinder Engine", "Auto Gear Shift", "Premium Features"]
+            }
+          ]
+        },
+        "Swift": {
+          "name": "Swift",
+          "bodyType": "Hatchback",
+          "category": "Mid-Range",
+          "priceRange": "PKR 44.6 - 47.7 lacs",
+          "variants": [
+            {
+              "name": "Swift GL",
+              "engine": "1200cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 44.60 lacs",
+              "features": ["4-Cylinder Engine", "5-Speed Manual"]
+            },
+            {
+              "name": "Swift GL (CVT)",
+              "engine": "1200cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 46.06 lacs",
+              "features": ["4-Cylinder Engine", "CVT Transmission"]
+            },
+            {
+              "name": "Swift GLX (CVT)",
+              "engine": "1200cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 47.66 lacs",
+              "features": ["4-Cylinder Engine", "CVT Transmission", "Premium Features"]
+            },
+            {
+              "name": "Swift GLX (CVT) Two Tone",
+              "engine": "1200cc",
+              "transmission": "CVT",
+              "fuelType": "Petrol",
+              "price": "PKR 47.66 lacs",
+              "features": ["4-Cylinder Engine", "CVT Transmission", "Two Tone Color"]
+            }
+          ]
+        },
+        "Every": {
+          "name": "Every",
+          "bodyType": "Van",
+          "category": "Commercial",
+          "priceRange": "PKR 29.1 - 29.7 lacs",
+          "variants": [
+            {
+              "name": "Every VX",
+              "engine": "660cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 29.12 lacs",
+              "features": ["Commercial Van", "Manual Transmission"]
+            },
+            {
+              "name": "Every VXR",
+              "engine": "660cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 29.65 lacs",
+              "features": ["Commercial Van", "Manual Transmission", "Enhanced Features"]
+            }
+          ]
+        },
+        "Ravi": {
+          "name": "Ravi",
+          "bodyType": "Pickup",
+          "category": "Commercial",
+          "priceRange": "PKR 19.0 - 19.8 lacs",
+          "variants": [
+            {
+              "name": "Ravi",
+              "engine": "800cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 19.76 lacs",
+              "features": ["Pickup Truck", "Manual Transmission"]
+            },
+            {
+              "name": "Ravi w/o Deck",
+              "engine": "800cc",
+              "transmission": "Manual",
+              "fuelType": "Petrol",
+              "price": "PKR 19.00 lacs",
+              "features": ["Pickup Truck", "Manual Transmission", "Without Deck"]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "maintenanceSchedules": {
+    "general": {
+      "basic": {
+        "interval": 5000,
+        "unit": "km",
+        "timeInterval": 6,
+        "timeUnit": "months",
+        "items": ["Engine Oil", "Oil Filter", "Basic Inspection"]
+      },
+      "minor": {
+        "interval": 10000,
+        "unit": "km",
+        "timeInterval": 12,
+        "timeUnit": "months",
+        "items": ["Air Filter", "Cabin Filter", "Detailed Inspection"]
+      },
+      "major": {
+        "interval": 25000,
+        "unit": "km",
+        "timeInterval": 24,
+        "timeUnit": "months",
+        "items": ["Spark Plugs", "Brake Inspection", "Transmission Service", "Comprehensive Service"]
+      }
+    },
+    "severe": {
+      "basic": {
+        "interval": 3000,
+        "unit": "km",
+        "timeInterval": 3,
+        "timeUnit": "months",
+        "items": ["Engine Oil", "Oil Filter", "Basic Inspection"]
+      },
+      "note": "For dusty roads, extreme heat, stop-and-go traffic conditions in Pakistan"
+    }
+  },
+  "fuelTypes": ["Petrol", "Diesel", "Hybrid", "CNG"],
+  "transmissionTypes": ["Manual", "Automatic", "CVT", "AGS", "e-CVT"],
+  "bodyTypes": ["Sedan", "Hatchback", "SUV", "Pickup", "Van", "Coupe"],
+  "categories": ["Budget", "Economy", "Mid-Range", "Premium", "Luxury", "Commercial"],
+  "lastUpdated": "2025-08-01"
+}
+

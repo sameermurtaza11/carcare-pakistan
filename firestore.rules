@@ -1,0 +1,116 @@
+// Firestore Security Rules for CarCare Pakistan
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    function hasValidUserData() {
+      return request.auth.uid != null && 
+             resource.data.userId == request.auth.uid;
+    }
+    
+    function isValidVehicleData() {
+      return request.resource.data.keys().hasAll(['make', 'model', 'year', 'registrationNumber']) &&
+             request.resource.data.make is string &&
+             request.resource.data.model is string &&
+             request.resource.data.year is number &&
+             request.resource.data.registrationNumber is string;
+    }
+    
+    function isValidFuelLogData() {
+      return request.resource.data.keys().hasAll(['vehicleId', 'date', 'liters', 'pricePerLiter', 'odometer']) &&
+             request.resource.data.vehicleId is string &&
+             request.resource.data.date is string &&
+             request.resource.data.liters is number &&
+             request.resource.data.pricePerLiter is number &&
+             request.resource.data.odometer is number;
+    }
+    
+    function isValidMaintenanceLogData() {
+      return request.resource.data.keys().hasAll(['vehicleId', 'date', 'serviceType', 'cost']) &&
+             request.resource.data.vehicleId is string &&
+             request.resource.data.date is string &&
+             request.resource.data.serviceType is string &&
+             request.resource.data.cost is number;
+    }
+    
+    function isValidExpenseLogData() {
+      return request.resource.data.keys().hasAll(['vehicleId', 'date', 'category', 'amount', 'description']) &&
+             request.resource.data.vehicleId is string &&
+             request.resource.data.date is string &&
+             request.resource.data.category is string &&
+             request.resource.data.amount is number &&
+             request.resource.data.description is string;
+    }
+
+    // Users collection - user profiles
+    match /users/{userId} {
+      allow read, write: if isAuthenticated() && isOwner(userId);
+    }
+
+    // Vehicles collection
+    match /vehicles/{vehicleId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid &&
+                       isValidVehicleData();
+    }
+
+    // Fuel logs collection
+    match /fuelLogs/{fuelLogId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid &&
+                       isValidFuelLogData();
+    }
+
+    // Maintenance logs collection
+    match /maintenanceLogs/{maintenanceLogId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid &&
+                       isValidMaintenanceLogData();
+    }
+
+    // Expense logs collection
+    match /expenseLogs/{expenseLogId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid &&
+                       isValidExpenseLogData();
+    }
+
+    // Reminders collection
+    match /reminders/{reminderId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid;
+    }
+
+    // Settings collection
+    match /settings/{userId} {
+      allow read, write: if isAuthenticated() && isOwner(userId);
+    }
+
+    // Notifications collection
+    match /notifications/{notificationId} {
+      allow read, write: if isAuthenticated() && hasValidUserData();
+      allow create: if isAuthenticated() && 
+                       request.resource.data.userId == request.auth.uid;
+    }
+
+    // Deny all other access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
